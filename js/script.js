@@ -21,8 +21,8 @@ function initTypingEffect() {
   if (!typingElement) return;
 
   const texts = [
-    'Software Engineer',
-    'Full Stack Developer', 
+    'Software & AI Engineer',
+    'Product Engineer',
     'AI Developer',
     'Web Developer'
   ];
