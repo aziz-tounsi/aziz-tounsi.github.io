@@ -80,6 +80,7 @@ function initTabNavigation() {
       const activeContent = document.getElementById(tabId);
       if (activeContent) {
         activeContent.classList.add('active');
+        trackSectionView(tabId);
         
         // Trigger fade-in animations for newly visible content
         setTimeout(() => {
@@ -99,6 +100,20 @@ function initTabNavigation() {
   if (activeTab) {
     triggerFadeInAnimations(activeTab);
   }
+}
+
+// A tab is a meaningful portfolio section even though this is a single HTML page.
+// Record it as a virtual page view so GA4 reveals what visitors actually inspect.
+function trackSectionView(tabId) {
+  try {
+    if (typeof gtag !== 'function') return;
+    const sectionName = tabId.charAt(0).toUpperCase() + tabId.slice(1);
+    gtag('event', 'page_view', {
+      page_title: `${document.title} | ${sectionName}`,
+      page_location: `${location.origin}${location.pathname}#${tabId}`,
+      page_path: `${location.pathname}#${tabId}`
+    });
+  } catch (e) {}
 }
 
 /* ========================================
