@@ -5,6 +5,7 @@
 
 document.addEventListener('DOMContentLoaded', function() {
   // Initialize all features
+  initPortfolioProjectOrder();
   initTypingEffect();
   initTabNavigation();
   initScrollAnimations();
@@ -12,6 +13,39 @@ document.addEventListener('DOMContentLoaded', function() {
   initParticleBackground();
   initMobileNavSlideHint();
 });
+
+/* ========================================
+   PORTFOLIO PROJECT ORDER
+======================================== */
+function initPortfolioProjectOrder() {
+  const grid = document.querySelector('#portfolio .portfolio-grid');
+  if (!grid) return;
+
+  const projectOrder = [
+    'Student Portal',
+    'Doctip',
+    'Pythagore',
+    'Fajr AlBayan',
+    'Educap',
+    'Plomb Expert',
+    'SAGE & STONE',
+    'Rytto'
+  ];
+
+  const cards = Array.from(grid.querySelectorAll('.portfolio-card'));
+  const orderedCards = projectOrder
+    .map(title => cards.find(card => {
+      const heading = card.querySelector('h4');
+      return heading && heading.textContent.toLowerCase().includes(title.toLowerCase());
+    }))
+    .filter(Boolean);
+
+  cards.forEach(card => {
+    if (!orderedCards.includes(card)) orderedCards.push(card);
+  });
+
+  orderedCards.forEach(card => grid.appendChild(card));
+}
 
 /* ========================================
    TYPING EFFECT
