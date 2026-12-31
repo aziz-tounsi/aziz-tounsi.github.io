@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aziz-tounsi.github.io/sitemap.xml
+Sitemap: https://aziztounsi.me/sitemap.xml
