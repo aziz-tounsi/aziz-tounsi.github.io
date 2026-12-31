@@ -1,8 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://aziztounsi.me/</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://aziztounsi.me/assets/og-cover.jpg</image:loc>
+      <image:title>Aziz Tounsi - Software and AI Engineer Portfolio</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://aziztounsi.me/assets/profile.png</image:loc>
+      <image:title>Aziz Tounsi Profile Portrait</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://aziztounsi.me/assets/talim-cover.jpg</image:loc>
+      <image:title>Talim - Student Portal and School SaaS</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://aziztounsi.me/assets/doctipcardcover.png</image:loc>
+      <image:title>Doctip - AI Healthcare Management Platform</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://aziztounsi.me/assets/pythagoresite.png</image:loc>
+      <image:title>Pythagore Official School Website</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://aziztounsi.me/assets/fajerlbayen-preview.png</image:loc>
+      <image:title>Fajr AlBayan Private Primary School Website</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://aziztounsi.me/assets/educap-preview.png</image:loc>
+      <image:title>Educap LLM Chatbot</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://aziztounsi.me/assets/plomb-expert-cover.jpg</image:loc>
+      <image:title>Plomb Expert Bilingual Service Website</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://aziztounsi.me/assets/sage-stone-preview.png</image:loc>
+      <image:title>SAGE and STONE E-commerce Store</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://aziztounsi.me/assets/rytto-preview.png</image:loc>
+      <image:title>Rytto Habit Tracker App</image:title>
+    </image:image>
   </url>
 </urlset>

@@ -1,0 +1,32 @@
+# Aziz Tounsi (Mouhamed Aziz Tounsi)
+
+> Software & AI Engineer based in Sahloul, Sousse, Tunisia. Builder of multi-tenant SaaS platforms, LLM assistants, Flutter mobile apps, and high-converting bilingual web applications.
+
+- Website: https://aziztounsi.me/
+- GitHub: https://github.com/aziz-tounsi
+- LinkedIn: https://www.linkedin.com/in/aziz-tounsi-4223aa2bb/
+- Email: tonsiaziz9@gmail.com
+- Languages: English (Fluent, TOEIC Certified), French (Intermediate), Arabic (Native)
+
+## Shipped Projects
+
+- [Talim - Student Portal & School SaaS](https://apps.apple.com/app/id6849090638): Multi-tenant school SaaS and iOS App Store student portal (Flutter Web/Mobile, Supabase RLS, family profiles, Timo AI study assistant). Demo: https://youtu.be/6CyE7wWn0_M
+- [Doctip - AI Healthcare Management Platform](https://aziztounsi.me/assets/doctipOvervew.MP4): Centralized patient data, AI symptom triage, SOAP note automation, Patient Recovery Index (PRI), and teleconsultation.
+- [Pythagore - Official School Website](https://pythagore.page/): Official responsive digital platform for Pythagore Private High School in Kairouan (React, TypeScript). Repo: https://github.com/aziz-tounsi/pythagore
+- [Fajr AlBayan - Private Primary School Website](https://fajerlbayen.vercel.app/): Bilingual French/Arabic RTL school website with grade showcases and online pre-enrollment (React, TypeScript, Tailwind CSS). Repo: https://github.com/aziz-tounsi/fajerlbayen
+- [Educap LLM Chatbot](https://educap-assistant.fly.dev/): Multilingual streaming LLM assistant supporting EN/FR/AR/TN with 30% lower latency (Python, Flask, LangChain, Gemini, Socket.IO).
+- [Plomb Expert - Bilingual Service Website](https://www.plomb-expert.be/): Bilingual FR/NL Belgian plumbing and heating lead-generation website with technical SEO foundations. Repo: https://github.com/aziz-tounsi/Plomberie
+- [SAGE & STONE E-commerce Store](https://sage-and-stone.vercel.app/): Full-stack Melbourne e-commerce storefront with JWT auth, cart, and Supabase PostgreSQL. Repo: https://github.com/medaziztounsi2004/site-vitrine
+- [Rytto - Habit Tracker App](https://rytto.vercel.app/): Cross-platform gamified habit tracker with streaks, offline Hive storage, and analytics (Flutter, Dart).
+
+## Education & Credentials
+
+- Engineering Cycle in Artificial Intelligence, EPI Digital School, Sousse, Tunisia (Sep 2026 - Present)
+- Software Engineering Degree (Taught in English, Très Bien — 17.5/20), EPI Digital School, Sousse, Tunisia (Sep 2023 - Jul 2026)
+- TOEIC English Certification (Sep 2026)
+
+## Core Technologies
+
+- Languages: Python, TypeScript, JavaScript, Dart, C#, C++, C, Java, SQL
+- Frameworks: React, React Native, Flutter, Flask, Node.js, ASP.NET, LangChain, Tailwind CSS
+- Data & Infra: PostgreSQL, Supabase, SQL Server, Docker, Nginx, Gunicorn, Vercel, Render, CI/CD, Technical SEO

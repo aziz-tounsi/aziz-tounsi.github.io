@@ -60,15 +60,17 @@ function initTypingEffect() {
     'AI Developer',
     'Web Developer'
   ];
-  
+
   let textIndex = 0;
-  let charIndex = 0;
-  let isDeleting = false;
+  const initialText = typingElement.textContent.trim();
+  const startsWithInitial = initialText === texts[0];
+  let charIndex = startsWithInitial ? texts[0].length : 0;
+  let isDeleting = startsWithInitial;
   let typingSpeed = 100;
 
   function type() {
     const currentText = texts[textIndex];
-    
+
     if (isDeleting) {
       typingElement.textContent = currentText.substring(0, charIndex - 1);
       charIndex--;
@@ -80,18 +82,18 @@ function initTypingEffect() {
     }
 
     if (!isDeleting && charIndex === currentText.length) {
-      typingSpeed = 2000; // Pause at end
+      typingSpeed = 2000;
       isDeleting = true;
     } else if (isDeleting && charIndex === 0) {
       isDeleting = false;
       textIndex = (textIndex + 1) % texts.length;
-      typingSpeed = 500; // Pause before new word
+      typingSpeed = 500;
     }
 
     setTimeout(type, typingSpeed);
   }
 
-  type();
+  setTimeout(type, startsWithInitial ? 2000 : 100);
 }
 
 /* ========================================
@@ -100,39 +102,60 @@ function initTypingEffect() {
 function initTabNavigation() {
   const tabBtns = document.querySelectorAll('.tab-btn');
   const tabContents = document.querySelectorAll('.tab-content');
+  const baseTitle = document.title;
+
+  function activateTab(tabId, { updateHash = false, track = false } = {}) {
+    const targetContent = document.getElementById(tabId);
+    if (!targetContent) return false;
+
+    tabBtns.forEach(b => {
+      const isMatch = b.dataset.tab === tabId;
+      b.classList.toggle('active', isMatch);
+      b.setAttribute('aria-selected', isMatch ? 'true' : 'false');
+    });
+
+    tabContents.forEach(c => c.classList.toggle('active', c.id === tabId));
+
+    const sectionName = tabId.charAt(0).toUpperCase() + tabId.slice(1);
+    document.title = tabId === 'portfolio' ? baseTitle : `${sectionName} | Aziz Tounsi`;
+
+    if (updateHash) {
+      const nextHash = tabId === 'portfolio' ? location.pathname : `#${tabId}`;
+      history.replaceState(null, '', nextHash);
+    }
+
+    if (track) {
+      trackSectionView(tabId);
+    }
+
+    setTimeout(() => {
+      triggerFadeInAnimations(targetContent);
+      if (tabId === 'skills') {
+        animateSkillBars();
+      }
+    }, 100);
+
+    return true;
+  }
 
   tabBtns.forEach(btn => {
-    btn.addEventListener('click', () => {
-      const tabId = btn.dataset.tab;
-
-      // Remove active class from all
-      tabBtns.forEach(b => b.classList.remove('active'));
-      tabContents.forEach(c => c.classList.remove('active'));
-
-      // Add active class to clicked tab
-      btn.classList.add('active');
-      const activeContent = document.getElementById(tabId);
-      if (activeContent) {
-        activeContent.classList.add('active');
-        trackSectionView(tabId);
-        
-        // Trigger fade-in animations for newly visible content
-        setTimeout(() => {
-          triggerFadeInAnimations(activeContent);
-          
-          // Re-trigger skill bar animations if skills tab
-          if (tabId === 'skills') {
-            animateSkillBars();
-          }
-        }, 100);
-      }
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      activateTab(btn.dataset.tab, { updateHash: true, track: true });
     });
   });
 
-  // Initial trigger for active tab
-  const activeTab = document.querySelector('.tab-content.active');
-  if (activeTab) {
-    triggerFadeInAnimations(activeTab);
+  window.addEventListener('hashchange', () => {
+    const hashId = location.hash.replace(/^#/, '');
+    if (hashId) activateTab(hashId, { track: true });
+  });
+
+  const initialHash = location.hash.replace(/^#/, '');
+  if (!initialHash || !activateTab(initialHash)) {
+    const activeTab = document.querySelector('.tab-content.active');
+    if (activeTab) {
+      triggerFadeInAnimations(activeTab);
+    }
   }
 }
 
