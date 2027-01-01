@@ -10,7 +10,7 @@
 
 ## Shipped Projects
 
-- [Talim - Student Portal & School SaaS](https://apps.apple.com/app/id6849090638): Multi-tenant school SaaS and iOS App Store student portal (Flutter Web/Mobile, Supabase RLS, family profiles, Timo AI study assistant). Demo: https://youtu.be/6CyE7wWn0_M
+- [Taalim - Student Portal & School SaaS](https://taalim.click/): Multi-tenant school SaaS and iOS App Store student portal (https://apps.apple.com/app/id6849090638) with Flutter Web/Mobile, Supabase RLS, family profiles, and Timo AI study assistant. Demo: https://youtu.be/6CyE7wWn0_M
 - [Doctip - AI Healthcare Management Platform](https://aziztounsi.me/assets/doctipOvervew.MP4): Centralized patient data, AI symptom triage, SOAP note automation, Patient Recovery Index (PRI), and teleconsultation.
 - [Pythagore - Official School Website](https://pythagore.page/): Official responsive digital platform for Pythagore Private High School in Kairouan (React, TypeScript). Repo: https://github.com/aziz-tounsi/pythagore
 - [Fajr AlBayan - Private Primary School Website](https://fajerlbayen.vercel.app/): Bilingual French/Arabic RTL school website with grade showcases and online pre-enrollment (React, TypeScript, Tailwind CSS). Repo: https://github.com/aziz-tounsi/fajerlbayen

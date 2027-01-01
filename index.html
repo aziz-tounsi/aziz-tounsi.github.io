@@ -27,7 +27,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Aziz Tounsi | Software &amp; AI Engineer in Tunisia</title>
   <meta name="description" content="Aziz Tounsi — Software &amp; AI Engineer in Tunisia building LLM apps, SaaS platforms, Flutter mobile apps, and modern React &amp; Python web solutions.">
-  <meta name="keywords" content="Aziz Tounsi, Mouhamed Aziz Tounsi, Software Engineer Tunisia, AI Engineer Tunisia, Full-Stack Developer, Flutter Developer, React, TypeScript, Python, LangChain, Talim">
+  <meta name="keywords" content="Aziz Tounsi, Mouhamed Aziz Tounsi, Software Engineer Tunisia, AI Engineer Tunisia, Full-Stack Developer, Flutter Developer, React, TypeScript, Python, LangChain, Taalim">
   <meta name="author" content="Aziz Tounsi">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -46,7 +46,7 @@
   <meta property="profile:last_name" content="Tounsi">
   <meta property="profile:username" content="aziz-tounsi">
   <meta property="og:title" content="Aziz Tounsi | Software &amp; AI Engineer">
-  <meta property="og:description" content="Software &amp; AI Engineer in Tunisia building Talim School SaaS (App Store), Doctip AI, Educap LLM Chatbot, and full-stack web apps.">
+  <meta property="og:description" content="Software &amp; AI Engineer in Tunisia building Taalim School SaaS (App Store), Doctip AI, Educap LLM Chatbot, and full-stack web apps.">
   <meta property="og:url" content="https://aziztounsi.me/">
   <meta property="og:site_name" content="Aziz Tounsi Portfolio">
   <meta property="og:image" content="https://aziztounsi.me/assets/og-cover.jpg">
@@ -93,6 +93,29 @@
       margin: 15px 0 !important;
       border: none !important;
       border-top: none !important;
+    }
+    .portfolio-buttons.portfolio-buttons--three {
+      flex-wrap: nowrap !important;
+      gap: 6px !important;
+      padding: 0 12px !important;
+    }
+    .portfolio-buttons--three .portfolio-btn {
+      padding: 8px 10px;
+      gap: 5px;
+      font-size: 0.78rem;
+      white-space: nowrap;
+      flex: 0 1 auto;
+    }
+    @media (max-width: 400px) {
+      .portfolio-buttons.portfolio-buttons--three {
+        padding: 0 8px !important;
+        gap: 4px !important;
+      }
+      .portfolio-buttons--three .portfolio-btn {
+        padding: 7px 7px;
+        gap: 4px;
+        font-size: 0.72rem;
+      }
     }
   </style>
 </head>
@@ -189,25 +212,30 @@
               <div class="portfolio-image">
                 <picture>
                   <source srcset="assets/talim-cover.webp" type="image/webp">
-                  <img src="assets/talim-cover.jpg" alt="Talim - Student Portal and School SaaS interface preview" class="portfolio-preview-img" width="1200" height="586" fetchpriority="high" decoding="async">
+                  <img src="assets/talim-cover.jpg" alt="Taalim - Student Portal and School SaaS interface preview" class="portfolio-preview-img" width="1200" height="586" fetchpriority="high" decoding="async">
                 </picture>
               </div>
 
-              <div class="portfolio-buttons">
+              <div class="portfolio-buttons portfolio-buttons--three">
+                <a href="https://taalim.click/" target="_blank" rel="noopener noreferrer"
+                   class="portfolio-btn ga-track" data-ga-event="project_demo" data-ga-label="taalim_website">
+                  <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+                  <span>Live Demo</span>
+                </a>
                 <a href="https://youtu.be/6CyE7wWn0_M" target="_blank" rel="noopener noreferrer"
-                   class="portfolio-btn ga-track" data-ga-event="project_video" data-ga-label="talim_youtube_demo">
+                   class="portfolio-btn ga-track" data-ga-event="project_video" data-ga-label="taalim_youtube_demo">
                   <i class="fab fa-youtube" aria-hidden="true"></i>
-                  <span>Video Demo</span>
+                  <span>YouTube</span>
                 </a>
                 <a href="https://apps.apple.com/app/id6849090638" target="_blank" rel="noopener noreferrer"
-                   class="portfolio-btn ga-track" data-ga-event="project_appstore" data-ga-label="talim_app_store">
+                   class="portfolio-btn ga-track" data-ga-event="project_appstore" data-ga-label="taalim_app_store">
                   <i class="fab fa-apple" aria-hidden="true"></i>
                   <span>App Store</span>
                 </a>
               </div>
 
               <div class="portfolio-content">
-                <h4>Talim - Student Portal &amp; School SaaS</h4>
+                <h4>Taalim - Student Portal &amp; School SaaS</h4>
                 <p class="project-impact"><b>Multi-tenant school SaaS &amp; iOS App Store student portal with Flutter Web/Mobile, Supabase RLS, family profiles, and Timo AI study assistant.</b></p>
                 <div class="portfolio-tags">
                   <span>Flutter</span>
@@ -583,22 +611,26 @@
               <div class="timeline-item">
                 <div class="timeline-dot"></div>
                 <div class="timeline-content">
-                  <h4>Founder &amp; Full-Stack Engineer — Talim (Student Portal &amp; School SaaS)</h4>
-                  <p class="timeline-place">Talim Experience · Multi-Tenant Educational Platform (iOS, Web &amp; Desktop)</p>
+                  <h4>Founder &amp; Full-Stack Engineer — Taalim (Student Portal &amp; School SaaS)</h4>
+                  <p class="timeline-place">Taalim · Multi-Tenant Educational Platform (iOS, Web &amp; Desktop)</p>
                   <span class="timeline-date">Dec 2025 - Present</span>
                   <ul class="timeline-details">
                     <li>Architected a multi-tenant educational SaaS ecosystem with Flutter Mobile (iOS/Android), Admin Dashboard (Web/Windows), and Super-Admin Platform Console.</li>
-                    <li>Published the Talim Experience student portal on the Apple App Store with multi-profile family switching, offline caching, bilingual FR/AR (RTL)/EN UI, and FCM push notifications.</li>
+                    <li>Published the Taalim student portal on the Apple App Store with multi-profile family switching, offline caching, bilingual FR/AR (RTL)/EN UI, and FCM push notifications.</li>
                     <li>Engineered strict multi-tenant PostgreSQL Row Level Security (RLS), Supabase Edge Functions, automated billing/invoicing, and TOTP 2FA authentication.</li>
                     <li>Built Timo, a context-aware AI study assistant proxied via Edge Functions with per-student isolation and daily usage quotas to support coursework, exam prep, and schedule/grade tracking.</li>
                   </ul>
+                  <a href="https://taalim.click/" target="_blank" rel="noopener noreferrer"
+                     class="project-link ga-track" data-ga-event="resume_demo" data-ga-label="taalim_website">
+                    <i class="fas fa-external-link-alt" aria-hidden="true"></i> Live Demo
+                  </a>
                   <a href="https://youtu.be/6CyE7wWn0_M" target="_blank" rel="noopener noreferrer"
-                     class="project-link ga-track" data-ga-event="resume_video" data-ga-label="talim_youtube_demo">
-                    <i class="fab fa-youtube"></i> Video Demo
+                     class="project-link ga-track" data-ga-event="resume_video" data-ga-label="taalim_youtube_demo">
+                    <i class="fab fa-youtube" aria-hidden="true"></i> YouTube
                   </a>
                   <a href="https://apps.apple.com/app/id6849090638" target="_blank" rel="noopener noreferrer"
-                     class="project-link ga-track" data-ga-event="resume_appstore" data-ga-label="talim_app_store">
-                    <i class="fab fa-apple"></i> App Store
+                     class="project-link ga-track" data-ga-event="resume_appstore" data-ga-label="taalim_app_store">
+                    <i class="fab fa-apple" aria-hidden="true"></i> App Store
                   </a>
                 </div>
               </div>
@@ -1040,7 +1072,7 @@
         "@id": "https://aziztounsi.me/#profilepage",
         "url": "https://aziztounsi.me/",
         "name": "Aziz Tounsi | Software & AI Engineer in Tunisia",
-        "description": "Portfolio of Software and AI Engineer Aziz Tounsi featuring Talim School SaaS, Doctip AI, Educap LLM Chatbot, Pythagore, Fajr AlBayan, and Plomb Expert.",
+        "description": "Portfolio of Software and AI Engineer Aziz Tounsi featuring Taalim School SaaS, Doctip AI, Educap LLM Chatbot, Pythagore, Fajr AlBayan, and Plomb Expert.",
         "inLanguage": "en",
         "dateModified": "2027-01-01",
         "isPartOf": { "@id": "https://aziztounsi.me/#website" },
@@ -1071,10 +1103,15 @@
             "position": 1,
             "item": {
               "@type": "SoftwareApplication",
-              "name": "Talim - Student Portal & School SaaS",
+              "name": "Taalim - Student Portal & School SaaS",
               "operatingSystem": "iOS, Web, Android, Windows",
               "applicationCategory": "EducationApplication",
-              "url": "https://apps.apple.com/app/id6849090638",
+              "url": "https://taalim.click/",
+              "downloadUrl": "https://apps.apple.com/app/id6849090638",
+              "sameAs": [
+                "https://apps.apple.com/app/id6849090638",
+                "https://youtu.be/6CyE7wWn0_M"
+              ],
               "image": "https://aziztounsi.me/assets/talim-cover.jpg",
               "description": "Multi-tenant school SaaS and iOS App Store student portal with Flutter Web/Mobile, Supabase RLS, family profiles, and Timo AI study assistant.",
               "author": { "@id": "https://aziztounsi.me/#aziz-tounsi" }
